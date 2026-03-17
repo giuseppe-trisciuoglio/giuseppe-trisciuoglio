@@ -2,7 +2,6 @@
 
 ![GitHub followers](https://img.shields.io/github/followers/giuseppe-trisciuoglio?style=social)
 ![GitHub stars](https://img.shields.io/github/stars/giuseppe-trisciuoglio?style=social)
-![Visitor Count](https://profile-counter.glitch.me/giuseppe-trisciuoglio/count.svg)
 
 ## 👋 About Me
 
@@ -45,7 +44,7 @@ I'm actively working on **[developer-kit](https://github.com/giuseppe-trisciuogl
 
 - **Email**: [giuseppe.trisciuoglio@f.technology](mailto:giuseppe.trisciuoglio@f.technology)
 - **LinkedIn**: [giuseppe-trisciuoglio](https://www.linkedin.com/in/giuseppe-trisciuoglio/)
-- **Company**: [F.technology](https://f.technology/)
+- **Company**: [f.technology](https://f.technology/)
 - **GitHub**: [giuseppe-trisciuoglio](https://github.com/giuseppe-trisciuoglio)
 - **Medium**: [giuseppe-trisciuoglio](https://medium.com/@giuseppe-trisciuoglio)
 - **My Site**: Work in progress, coming soon!
