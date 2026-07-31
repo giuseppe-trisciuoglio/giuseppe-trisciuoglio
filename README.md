@@ -23,8 +23,8 @@ I'm actively working on **[developer-kit](https://github.com/giuseppe-trisciuogl
 ## 🛠️ Tech Stack & Skills
 
 ### Backend/Enterprise
-- **Languages**: Java, TypeScript, Python, PHP (Only if really necessary 😉)
-- **Frameworks**: Spring Boot, NestJS, Node.js
+- **Languages**: Java, Python, TypeScript and PHP (Only if really necessary 😉)
+- **Frameworks**: Spring Boot, Camel 
 - **Databases**: SQL & NoSQL
 - **Architecture**: Clean Architecture, DDD, Hexagonal Architecture
 
