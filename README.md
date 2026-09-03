@@ -31,13 +31,13 @@ Building tooling for **agentic development** — workflows where AI agents write
 ## 🛠️ Tech Stack & Skills
 
 ### AI & Agents
-- **Agent tooling**: Claude Code, pi, MCP servers, Cursor
+- **Agent tooling**: pi, Claude Code, Kimi Code, MCP servers
 - **AI systems**: LLM orchestration, RAG, guardrails, token/cost observability
 - **AI engineering**: prompt & context engineering, evals, agentic workflows
 
 ### Backend/Enterprise
-- **Languages**: Java, Python, TypeScript and PHP (Only if really necessary 😉)
-- **Frameworks**: Spring Boot, Camel
+- **Languages**: Java, Python, TypeScript and PHP 
+- **Frameworks**: Spring Boot, Camel, Symphony, NestJS
 - **Databases**: SQL & NoSQL
 - **Architecture**: Clean Architecture, DDD, Hexagonal Architecture
 
